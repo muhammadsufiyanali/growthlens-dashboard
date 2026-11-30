@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowthLens: Marketing Analytics Dashboard Concept | Future Vision Enterprises</title>
+    <meta name="description" content="GrowthLens is a digital marketing analytics dashboard concept by Future Vision Enterprises.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow g1"></div><div class="glow g2"></div>
+    <div class="wrap">
+        <header class="top">
+            <div class="brand"><span><i class="fa-solid fa-chart-line"></i></span><div>GrowthLens<small>Marketing Analytics</small></div></div>
+            <div class="client"><b>BB</b><div><strong>Bloom Boutique</strong><small>Fashion e-commerce · Demo account</small></div></div>
+            <div class="range" id="range"><button data-r="7">7D</button><button data-r="30" class="on">30D</button><button data-r="90">90D</button></div>
+        </header>
+
+        <p class="demo-note"><i class="fa-solid fa-circle-info"></i> Concept dashboard by Future Vision Enterprises. All figures are sample data for demonstration.</p>
+
+        <section class="kpis" id="kpis"></section>
+
+        <section class="row r1">
+            <div class="card">
+                <div class="card-head"><div><h3>Traffic &amp; conversions</h3><small id="traffic-sub"></small></div><div class="legend"><span><i style="background:#A78BFA"></i>Sessions</span><span><i style="background:#F472B6"></i>Conversions</span></div></div>
+                <div class="chart-box"><svg id="area" viewBox="0 0 700 260" preserveAspectRatio="none"></svg><div class="tip" id="tip"></div></div>
+            </div>
+            <div class="card">
+                <div class="card-head"><div><h3>Traffic sources</h3><small>Share of sessions</small></div></div>
+                <div class="donut-wrap"><svg id="donut" viewBox="0 0 200 200"></svg><div class="donut-center"><strong id="donut-total"></strong><small>sessions</small></div></div>
+                <ul class="sources" id="sources"></ul>
+            </div>
+        </section>
+
+        <section class="row r2">
+            <div class="card">
+                <div class="card-head"><div><h3>Campaign performance</h3><small>Paid campaigns in selected period</small></div></div>
+                <div class="table-wrap"><table><thead><tr><th>Campaign</th><th>Platform</th><th class="n">Spend</th><th class="n">Clicks</th><th class="n">CTR</th><th class="n">Conv.</th><th class="n">ROAS</th><th>Status</th></tr></thead><tbody id="campaigns"></tbody></table></div>
+            </div>
+            <div class="card">
+                <div class="card-head"><div><h3>Conversion funnel</h3><small>Visitor journey</small></div></div>
+                <div class="funnel" id="funnel"></div>
+            </div>
+        </section>
+
+        <section class="row r3">
+            <div class="card">
+                <div class="card-head"><div><h3>Top landing pages</h3><small>By sessions</small></div></div>
+                <ul class="pages" id="pages"></ul>
+            </div>
+            <div class="card">
+                <div class="card-head"><div><h3>Social media</h3><small>Followers &amp; engagement</small></div></div>
+                <div class="socials" id="socials"></div>
+            </div>
+            <div class="card insight">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <h3>Smart insights</h3>
+                <ul id="insights"></ul>
+            </div>
+        </section>
+        <footer class="credit">Designed &amp; developed by <a href="https://saconsultancy.pk/futurevision/" target="_blank" rel="noopener">Future Vision Enterprises</a> · Concept project with sample data</footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
